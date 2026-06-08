@@ -1,0 +1,282 @@
+Bot: Welcome to Smart Student Assistant Chatbot!
+Bot: Type 'help' to view commands.
+You: help
+Bot: 
+Available Commands:
+
+hello
+time
+date
+joke
+motivation
+quiz
+calculate 5+5
+meaning of python
+attendance
+exam
+library
+faculty
+sad
+happy
+angry
+tired
+bye
+
+You: hello
+Bot: Hello! Welcome to SmartBot.
+Bot: Hello! I am SmartBot.
+Bot: You can chat with me naturally.
+Bot: Hello! I am SmartBot.
+Bot: You can chat with me naturally.
+You: hello
+Bot: Hi! Nice to talk with you.
+You: can you say some jokes
+Bot: Why was the computer cold? It forgot to close windows.
+You: i was depressed can you say some motivational quotes
+Bot: I understand.
+You: yeah can you motivate me
+Bot: Success starts with self-belief.
+Bot: Hello! I am SmartBot.
+Bot: You can chat with me naturally.
+You: hello
+Bot: Hey! How can I help you?
+You: yeah i am depressed 
+Bot: Can you tell me more?
+You: i need someone to motivate me
+Bot: How can I motivate you? Tell me your situation.
+You: i have been facing failure in studies
+Bot: AI stands for Artificial Intelligence.
+You: not that 
+Bot: Oh nice!
+You: i have been rejected from my job
+Bot: Interesting...
+Bot: Hello! I am SmartBot.
+Bot: You can chat with me naturally.
+You: hi
+Bot: Hi! Nice to talk with you.
+Bot: Hello! I am SmartBot.
+Bot: You can chat with me naturally.
+You: hi
+Bot: Hi! Nice to talk with you.
+You: what is your name
+Bot: My name is SmartBot.
+You: i am depressed today
+Bot: 
+I am sorry that you are feeling this way.
+
+Remember that difficult phases are temporary.
+
+You are stronger than you think, and things can improve slowly step by step.
+
+You: yeah
+Bot: Can you tell me more?
+You: i am failed in exam . my studies are so weak
+Bot: 
+Failure in studies does not define your future.
+
+Every successful person has failed at some point.
+
+"Success is built from patience, learning, and consistency."
+
+Keep believing in yourself.
+
+You: tomorrow is exam . i got feared about it
+Bot: Prepare well and revise regularly. You can do it.
+You: my brother was rejected from a job .how can i motivate him
+Bot: Hey! How can I help you?
+Bot: Hello! I am SmartBot.
+Bot: 
+I can talk with you about emotions, motivation,
+studies, stress, jobs, jokes, dictionary meanings,
+AI, Python, calculations and more.
+
+You can chat with me naturally.
+
+Bot: Hello! I am SmartBot.
+Bot: Hello! I am SmartBot.
+You: hey
+Bot: Hey! How can I help you?
+You: what is your name
+Bot: My name is SmartBot.
+You: how are you??
+Bot: I am doing great. Thanks for asking!
+You: i am so depressed today
+Bot: 
+I am sorry that you are feeling this way.
+
+Remember that difficult phases are temporary.
+
+You are stronger than you think, and things can improve slowly step by step.
+
+You: i have been weak in studies nowadays
+Bot: Can you tell me more?
+You: i am got low marks in test
+Bot: I understand.
+Bot: Hello! I am SmartBot.
+You: hi
+Bot: Hi! Nice to talk with you.
+You: what is your name
+Bot: My name is SmartBot.
+You: how are you
+Bot: I am doing great. Thanks for asking!
+You: i'm so depressed
+Bot: 
+I am sorry that you are feeling this way.
+
+Remember that difficult phases are temporary.
+
+You are stronger than you think, and things can improve slowly step by step.
+
+You: i have been weak in studies nowadays
+Bot: 
+Marks do not decide your intelligence or future.
+
+Everyone learns at different speeds.
+
+Focus on improvement instead of perfection.
+
+"Success comes from consistent effort."
+
+Believe in yourself and keep trying.
+
+You: i a have a test tomorrow
+Bot: 
+Marks do not decide your intelligence or future.
+
+Everyone learns at different speeds.
+
+Focus on improvement instead of perfection.
+
+"Success comes from consistent effort."
+
+Believe in yourself and keep trying.
+
+You: i feared because i have exams tomorrow
+Bot: Prepare well and revise regularly. You can do it.
+You: my brother got rejected from his  job . how can i motivate him
+Bot: Of course. Tell me what you are going through.
+You: he was rejected from a job
+Bot: 
+Job rejection is not the end of the journey.
+
+Support yourself and remember that many successful people faced rejection before success.
+
+"Failure is part of success."
+
+Better opportunities will come.
+
+Bot: Hello! I am SmartBot.
+You: hi
+Bot: Hey! How can I help you?
+You: my brother got rejected from his job how can i motivate him
+Bot: Of course. Tell me what you are going through.
+You: i want to motivate him
+Bot: Of course. Tell me what you are going through.
+You: 
+Bot: Can you tell me more?
+You: how can i motivate him
+Bot: Of course. Tell me what you are going through.
+You: my brother was rejected from his job
+Bot: 
+Support your brother emotionally and encourage him not to lose hope.
+
+Many successful people faced rejection before achieving success.
+
+Tell him that one rejection does not decide his future.
+
+Better opportunities will come soon.
+
+You: my friend got love failure 
+Bot: 
+Heartbreak is painful, but healing takes time.
+
+Do not lose your self-worth because of one relationship.
+
+Better days and better people will come into your life.
+
+You: for past one week i was handling my family problems
+Bot: 
+Family struggles can feel heavy sometimes.
+
+Stay calm, patient, and take things one step at a time.
+
+"Tough times never last, but tough people do."
+
+You: i fought with my friend
+Bot: Oh nice!
+Bot: Hello! I am SmartBot.
+You: hi
+Bot: Hey! How can I help you?
+You: i fought with my friend
+Bot: 
+Misunderstandings happen in friendships.
+
+Communication and patience can solve many problems.
+
+True friendships become stronger after understanding each other.
+
+Do not let temporary anger destroy valuable relationships.
+
+You: i am feeling lonely
+Bot: 
+Being alone sometimes helps us grow stronger.
+
+You are valuable and important.
+
+Better connections will come into your life.
+
+You: i am so stressed
+Bot: 
+Please take care of yourself.
+
+Rest when needed, but never give up.
+
+"You have survived every difficult day until now."
+
+You: i am so happy today
+Bot: I am happy to hear that.
+You: i am feeling sad
+Bot: I am here for you.
+You: can you  tell me a current time
+Bot: Current time is 08:49 PM
+You: what's today date
+Bot: Today's date is 08-06-2026
+You: what is python
+Bot: Python is a powerful programming language.
+You: what is ai
+Bot: AI stands for Artificial Intelligence.
+You: can you tell me about chatbot
+Bot: I understand.
+You: what is chatbot
+Bot: A chatbot is a software that communicates with users.
+You: can you do some jokes
+Bot: Why was the computer cold? It forgot to close windows.
+You: more
+Bot: Interesting...
+You: more jokes
+Bot: Why was the computer cold? It forgot to close windows.
+Bot: Hello! I am SmartBot.
+You: hi
+Bot: Hi! Nice to talk with you.
+You: can you do some jokes
+Bot: Why was the math book sad? Because it had too many problems.
+You: i want to calculations can you add 2+4352676789981515617
+Bot: Interesting...
+Bot: Hello! I am SmartBot.
+You: hi
+Bot: Hi! Nice to talk with you.
+You: hey
+Bot: Hi! Nice to talk with you.
+You: can you add 2+1234455667789434678900
+Bot: The answer is 1234455667789434678902
+You: can you multiply 2 * 123345567889900
+Bot: The answer is 246691135779800
+You: i need some jokes to entertain my mind
+Bot: Why do programmers hate nature? Too many bugs!
+You: ok thank you
+Bot: You're welcome!
+You: bye see you  later
+Bot: Goodbye! Have a wonderful day.
+You: bye see you  later
+Bot: Goodbye! Have a wonderful day.
+Bot: Hello! I am SmartBot.
